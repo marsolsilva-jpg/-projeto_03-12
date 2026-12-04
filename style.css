@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eee;
+}
+
+header,
+footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #F5A623;
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 0;
+}
+
+.description,
+.imagens img {
+    background: white;
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.imagens {
+    display: flex;
+    gap: 20px;
+}
+
+.imagens img {
+    width: 200px;
+}
+
+@media (max-width: 768px) {
+
+    header,
+    footer,
+    .imagens {
+        flex-direction: column;
+    }
+}
